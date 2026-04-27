@@ -1,0 +1,62 @@
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.step {
+  text-align: center;
+}
+
+.circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  line-height: 45px;
+  font-weight: bold;
+  position: relative;
+}
+
+/* Completed */
+.step.completed .circle {
+  background: #28a745;
+  color: #fff;
+}
+.step.completed .circle::after {
+  content: "✓";
+}
+.step.completed:hover .circle {
+  background: #218838;
+  cursor: pointer;
+}
+
+/* Current */
+.step.current .circle {
+  background: #007bff;
+  color: #fff;
+}
+.step.current .circle::after {
+  content: attr(data-step);
+}
+
+/* Pending */
+.step.pending .circle {
+  border: 2px solid #6c757d;
+  color: #6c757d;
+}
+.step.pending {
+  cursor: not-allowed;
+}
+
+/* Connector */
+.connector {
+  width: 80px;
+  height: 3px;
+}
+.connector.green {
+  background: #28a745;
+}
+.connector.gray {
+  background: #dee2e6;
+}

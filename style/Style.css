@@ -1,0 +1,256 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  padding-top: 70px;
+  display: flex;
+  flex-direction: column;
+  background-color: #203771;
+}
+
+/* Main content */
+main {
+  flex: 1 0 auto;
+  margin-left: 15%;
+  padding: 40px;
+  background-color: #ececec;
+}
+
+article {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.profile-container article {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: 20px;
+  margin-top: 20px;
+}
+
+/* Form style */
+fieldset {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 5px;
+  border-color: #0d0d0e;
+}
+
+legend {
+  padding: 0 10px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-color: #334352;
+  font-weight: 50;
+  border-radius: 5px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+}
+
+button {
+  background-color: #29458b;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  border: 3px solid #29458b;
+}
+
+button:hover {
+  background-color: #e0e9ff;
+  color: #29458b;
+}
+
+button:active {
+  background-color: #1f3366;
+  border-color: #1f3366;
+  color: #e4ecff;
+}
+
+textarea {
+  width: 100%;
+  height: 110px;
+  padding: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  border: 1px solid #000000;
+  border-radius: 3px;
+  background-color: #fbfbfb;
+}
+
+textarea:focus {
+  border-color: #000000;
+  font: bold;
+  background-color: #ffffff;
+}
+
+small {
+  display: block;
+  color: red;
+  font-weight: bold;
+  font-size: 13px;
+  margin-top: -10px;
+  margin-bottom: 15px;
+}
+
+/* *-*-*-*-*-*-* File Display Container *-*-*-*-*-*-* */
+/* file container */
+.file-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: box-shadow 0.2s ease;
+}
+
+.file-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* File Type Icon*/
+.file-icon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  margin-right: 15px;
+  border: 2px solid;
+}
+
+/* PDF */
+.file-icon[data-type="pdf"] {
+  color: #dc3545;
+  background: #f8d7da;
+  border-color: #dc3545;
+}
+
+.file-icon[data-type="pdf"]::after {
+  content: "PDF";
+}
+
+/* DOC / DOCX */
+.file-icon[data-type="doc"],
+.file-icon[data-type="docx"] {
+  color: #007bff;
+  background: #d1ecf1;
+  border-color: #007bff;
+}
+
+.file-icon[data-type="doc"]::after,
+.file-icon[data-type="docx"]::after {
+  content: "DOC";
+}
+
+/* image */
+.file-icon[data-type="jpg"],
+.file-icon[data-type="png"],
+.file-icon[data-type="gif"] {
+  color: #28a745;
+  background: #d4edda;
+  border-color: #28a745;
+}
+
+.file-icon[data-type="jpg"]::after,
+.file-icon[data-type="png"]::after,
+.file-icon[data-type="gif"]::after {
+  content: "IMG";
+}
+
+/* zip / rar */
+.file-icon[data-type="zip"],
+.file-icon[data-type="rar"] {
+  color: #6f42c1;
+  background: #e2d9f3;
+  border-color: #6f42c1;
+}
+
+.file-icon[data-type="zip"]::after,
+.file-icon[data-type="rar"]::after {
+  content: "ZIP";
+}
+
+/* generic */
+.file-icon[data-type="file"] {
+  color: #6c757d;
+  background: #e9ecef;
+  border-color: #6c757d;
+}
+
+.file-icon[data-type="file"]::after {
+  content: "FILE";
+}
+
+/* file information*/
+.file-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* file name */
+.file-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #212529;
+  text-decoration: none;
+  max-width: 400px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-name:hover {
+  text-decoration: underline;
+}
+
+/* file size */
+.file-size {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+/* upload date */
+.file-date {
+  font-size: 13px;
+  color: #adb5bd;
+}
+
+/* empty state */
+.files-empty {
+  text-align: center;
+  font-size: 14px;
+  color: #6c757d;
+  padding: 20px;
+  background: #f8f9fa;
+  border: 1px dashed #dee2e6;
+  border-radius: 6px;
+}

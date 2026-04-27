@@ -1,0 +1,471 @@
+.freelancer-name {
+  font-size: 15px;
+  font-weight: bold;
+  color: #8c44ca;
+  text-decoration: none;
+}
+
+.freelancer-name:hover {
+  color: #3f086e;
+  text-decoration: underline;
+}
+
+.hent {
+  color: #007bff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* progress breadcrumb navigation */
+.progress-breadcrumb {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 10px 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+/* *-*-*-*-*-* Step Style *-*-*-*-*-* */
+/* *-*-*-*-*-* Step Style *-*-*-*-*-* */
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Step */
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 160px;
+  text-decoration: none;
+}
+
+/* Circle */
+.circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-decoration: none;
+}
+
+/*  Label  */
+.stepper .step small {
+  font-size: 13px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/*  Completed  */
+.step.completed .circle {
+  background-color: #28a745;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.step.completed .circle::after {
+  content: "✓";
+}
+
+.step.completed small {
+  color: #28a745;
+  font-weight: 700;
+  cursor: default;
+  text-decoration: none;
+}
+
+.step.completed a {
+  cursor: pointer;
+}
+
+.step.completed a:hover .circle {
+  background-color: #218838;
+  text-decoration: none;
+}
+
+/*  Current  */
+.step.current .circle {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.step.current .circle::after {
+  content: attr(data-step);
+}
+
+.step.current small {
+  color: #007bff;
+  font-weight: 700;
+  cursor: default;
+}
+
+/*  Pending  */
+.step.pending .circle {
+  background-color: #e9ecef;
+  border: 2px solid #6c757d;
+  color: #6c757d;
+}
+
+.step.pending small {
+  color: #6c757d;
+  font-weight: 400;
+  cursor: not-allowed;
+}
+
+.connector {
+  width: 80px;
+  height: 3px;
+  margin: 0 8px;
+  background-color: #dee2e6;
+}
+
+.connector.completed {
+  background-color: #28a745;
+  text-decoration: none;
+}
+
+/* input date */
+input[type="date"] {
+  margin-top: 6px;
+  padding: 8px 10px;
+  width: 100%;
+  font-size: 14px;
+  border: 1px solid #525252;
+  border-radius: 6px;
+  outline: none;
+}
+
+.date {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Focus State */
+input[type="date"]:focus {
+  border-color: #0054ae;
+  box-shadow: 0 0 0 2px #006adc1a;
+}
+
+input[type="date"]:disabled {
+  background-color: #e9ecef;
+  cursor: not-allowed;
+}
+
+/* Step 3 Checkout */
+.checkout-step3 fieldset {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.checkout-content {
+  display: flex;
+  gap: 20px;
+}
+
+/* Main Content */
+.checkout-main {
+  flex: 65%;
+}
+
+.service-card {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.service-card summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.service-details {
+  margin-top: 10px;
+}
+
+.files-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.file-card {
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  padding: 5px;
+  width: 150px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.file-icon {
+  font-size: 16px;
+}
+
+.empty-files {
+  font-style: italic;
+  color: #555;
+}
+
+/* Sidebar */
+.checkout-sidebar {
+  flex: 35%;
+  position: sticky;
+  top: 20px;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  max-height: fit-content;
+}
+
+.order-count {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.summary-card {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.service-title {
+  font-weight: bold;
+}
+
+.checkmark {
+  color: green;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.summary-totals {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.grand-total {
+  color: #007bff;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #eee;
+  color: #333;
+}
+
+.place-order-btn {
+  background-color: #28a745;
+  color: white;
+  width: 100%;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.place-order-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* === Order Success Page Styles === */
+/* === Order Success Page === */
+.order-success-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* === Success Banner === */
+.success-banner {
+  width: 100%;
+  background-color: #28a745;
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.success-banner .checkmark-circle {
+  display: inline-block;
+  font-size: 48px;
+  background: #ffffff;
+  color: #28a745;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  line-height: 80px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.success-banner h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.success-banner .subtext {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.success-banner .total-amount {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* === Orders Container === */
+.orders-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === Order Card === */
+.order-card {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Order Header */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.order-id {
+  font-weight: bold;
+  color: #007bff;
+  font-size: 18px;
+}
+
+.order-status {
+  background: orange;
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Order Details */
+.order-details p {
+  margin: 5px 0;
+}
+
+.service-title {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.freelancer-name a {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.freelancer-name a:hover {
+  text-decoration: underline;
+}
+
+.total-amount {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.expected-delivery {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+/* Order Actions Button */
+.order-actions {
+  margin-top: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 16px;
+  text-align: center;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: #ffffff;
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+}
+
+.btn-lg {
+  padding: 15px 30px;
+  font-size: 18px;
+}
+
+/* Page Actions */
+.page-actions {
+  text-align: center;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}

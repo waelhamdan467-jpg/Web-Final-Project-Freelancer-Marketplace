@@ -1,0 +1,606 @@
+.main-content {
+  display: flex;
+  flex-direction: row;
+  max-width: 1300px;
+}
+
+.article {
+  flex: 1;
+  padding: 30px;
+  background: #f8f9fa;
+  max-width: 1250px;
+}
+
+/* Inactive Notice */
+.inActive-note {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  color: #856404;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Two Column Layout */
+.service-layout {
+  display: grid;
+  grid-template-columns: 65% 35%;
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* -/-/-/-/-/-/-/-/- Details Information - Left Column (65%) -/-/-/-/-/-/-/-/- */
+.service-left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Service Title Section */
+.service-title-section {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.service-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #212529;
+  margin: 0 0 15px 0;
+  line-height: 1.3;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #0956a7;
+}
+
+/* category */
+.category {
+  margin: 0 8px;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+/* Featured Badge */
+.featured-badge {
+  display: inline-block;
+  background: #ffd700;
+  color: #000000;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* image section */
+.image-section {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Main Image */
+/* hide all main images */
+.main-image-wrapper {
+  display: none; /* hide all images */
+}
+
+/* show the target image */
+.main-image-wrapper:target {
+  display: block;
+}
+
+/* show first image if no target in URL */
+.image-section:not(:has(:target)) .main-image-wrapper:first-child {
+  display: block;
+}
+
+.main-image-wrapper img {
+  width: 100%;
+  max-width: 600px;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Thumbnails */
+.other-image-section {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.other-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.other-image:hover {
+  border-color: #007bff;
+  opacity: 0.8;
+}
+
+/* Highlight thumbnail of target image */
+#img1:target ~ .other-image-section a[href="#img1"] img,
+#img2:target ~ .other-image-section a[href="#img2"] img,
+#img3:target ~ .other-image-section a[href="#img3"] img {
+  border-color: #007bff;
+}
+
+/* Freelancer Info Card */
+.freelancer-info-card {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e2e2e2;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000000;
+  margin: 0 0 15px 0;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #0956a7;
+}
+
+.freelancer-content {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.freelancer-photo {
+  margin: 0;
+}
+
+.freelancer-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #0056b3;
+}
+
+.freelancer-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.freelancer-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #212529;
+  text-decoration: none;
+}
+
+.freelancer-name:hover {
+  color: #007bff;
+}
+
+.member-since {
+  font-size: 13px;
+  color: #5d5f62;
+  margin: 0;
+}
+
+.view-profile {
+  font-size: 14px;
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.view-profile:hover {
+  text-decoration: underline;
+}
+
+/* service description section */
+.service-description-section {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.section-title-desc {
+  font-size: 20px;
+  font-weight: 600;
+  color: #191c1e;
+  margin: 0 0 15px 0;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #0956a7;
+}
+
+.service-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #212529;
+  margin: 0;
+  max-width: 100%;
+}
+
+/* -/-/-/-/-/-/-/-/- Booking Card - Right Column (35%) -/-/-/-/-/-/-/-/- */
+.right-column {
+  position: relative;
+  padding: 0px 20px;
+}
+
+.booking-card {
+  position: sticky;
+  top: 90px;
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Price  */
+.price-section {
+  text-align: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #5b5b5b;
+}
+
+.price-label {
+  font-size: 14px;
+  color: #808080;
+  margin: 0 0 5px 0;
+}
+
+.price-number {
+  font-size: 32px;
+  font-weight: 600;
+  color: #28a745;
+  margin: 0;
+}
+
+/* Service Info Items */
+.service-info-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0 20px;
+  padding-bottom: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #000000;
+}
+
+.time::before {
+  content: "🕒 ";
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.revisions::before {
+  content: "🔄 ";
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Buttons Section */
+.button-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid #5b5b5b;
+}
+
+.cart-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Button Styles */
+.btn {
+  cursor: pointer;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+/*Contact Button*/
+.btn-contact {
+  background: #535353;
+  color: white;
+  border: 3px solid #202326;
+}
+
+.btn-contact:hover {
+  background: #292d31;
+}
+
+/*Edit Service*/
+.btn-edit {
+  background: #ffc107;
+  color: #323232;
+  border: 3px solid #ffc107;
+}
+
+.btn-edit:hover {
+  background: #ffdd1c;
+  border: 3px solid #ffd700;
+}
+
+/*Add to Crd*/
+.add-card {
+  background-color: #ffffff;
+  color: #007bff;
+  border: 3px solid #007bff;
+}
+
+.add-card:hover {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.add-card:active {
+  background-color: #ffffff;
+  border-color: #007bff;
+  color: #007bff;
+}
+
+/*Order Now*/
+.order-now {
+  background-color: #007bff;
+  color: #ffffff;
+  border: 3px solid #007bff;
+}
+
+.order-now:hover {
+  background-color: #ffffff;
+  color: #007bff;
+}
+
+.order-now:active {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: #ffffff;
+}
+
+/* *-*-*-*-*-*-*- Freelancer Profile Page *-*-*-*-*-*-*- */
+/* Freelancer Card */
+.freelancer-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.title-card {
+  text-align: center;
+  font-weight: bold;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.freelancer-content {
+  display: flex;
+  gap: 30px;
+}
+
+/* Left side */
+.freelancer-left {
+  width: 260px;
+  text-align: center;
+  border-right: 2px solid #ababab;
+  padding-right: 30px;
+}
+
+/* Photo */
+.border-photo {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #003b7b;
+  margin-bottom: 15px;
+}
+
+.freelancer-name {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.freelancer-location,
+.freelancer-date {
+  color: #6c757d;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* Right side */
+.freelancer-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.information h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #003b7b;
+}
+
+.information p {
+  margin: 0;
+  line-height: 1.6;
+  color: #212529;
+}
+
+/* freelancer information Right */
+.freelancer-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.information h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #003b7b;
+  font-weight: bold;
+}
+
+.information p {
+  margin: 0;
+  line-height: 1.6;
+  color: #272b2f;
+}
+
+/* Services Card */
+.services-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  border: 1px solid #cccccc;
+  height: 350px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.service-card:hover {
+  border: 1px solid #6a6a6a;
+  background-color: #eaeaea;
+  overflow: hidden;
+}
+
+.service-card img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.service-info {
+  padding: 15px;
+}
+
+.service-info h4 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+}
+
+.service-info small {
+  margin-top: 5px;
+  color: #6c757d;
+}
+
+.service-info p {
+  margin: 8px 0 0;
+  font-weight: 600;
+  color: #28a745;
+}
+
+/*Back button*/
+.back {
+  background-color: #29458b;
+  color: #ffffff;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+  border: 2px solid #29458b;
+}
+
+.back:hover {
+  background-color: #e0e9ff;
+  color: #29458b;
+}
+
+.back:active {
+  background-color: #1f3366;
+  border-color: #1f3366;
+  color: #e4ecff;
+}
+
+.title-link {
+  color: #000000;
+  text-decoration: none;
+}
+
+.title-link:hover {
+  color: #0069d8;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.featured-inprofile {
+  position: absolute;
+  text-align: center;
+  padding-top: 4px;
+  background: #ffd700;
+  color: #000000;
+  border-radius: 0 0 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+  width: 100px;
+  height: 25px;
+  margin-top: 0px;
+}
+
+.errorr-add-to-cart {
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+  background-color: #f8d7da;
+  color: #9b1422;
+  border: 1px solid #e6a2a8;
+}
+
+.success-add-to-cart {
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+  background-color: #d4edda;
+  color: #17742d;
+  border: 1px solid #9fd2ab;
+}

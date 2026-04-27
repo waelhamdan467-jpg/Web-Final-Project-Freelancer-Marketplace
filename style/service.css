@@ -1,0 +1,465 @@
+.container-stat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 20px;
+  box-shadow: 0 4px 12px #0000001a;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.stat-title {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.stats-card {
+  flex: 1;
+  min-width: 130px;
+  height: 100px;
+  background-color: #e2efff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #163d70;
+  border-width: 2px;
+  box-shadow: 0 2px 8px rgba(15, 45, 86, 0.25);
+}
+
+.stats-card h3 {
+  font-size: 16px;
+  color: #000000;
+  margin-bottom: 15px;
+}
+
+.stats-card p {
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* Table */
+.table-block {
+  max-height: 500px;
+  overflow-y: auto;
+  border: 1px solid #dee2e6;
+}
+
+.contant-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.contant-table thead th {
+  position: sticky;
+  top: 0;
+  background-color: #f8f9fa;
+  color: #212529;
+  text-align: center;
+  font-weight: 600;
+  padding: 12px;
+  border-bottom: 2px solid #dee2e6;
+  z-index: 10;
+}
+
+.contant-table td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.contant-table tbody tr:nth-child(odd) {
+  background-color: #f8f9fa;
+}
+
+.contant-table tbody tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+.contant-table tbody tr:hover {
+  background-color: #e7f3ff;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+/* link in table */
+.table-link {
+  color: #0d6efd;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.table-link:hover {
+  text-decoration: underline;
+}
+
+.edit {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.image {
+  width: 80px;
+  height: 60px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.featured::before {
+  content: "⭐ ";
+  color: #ffd700;
+  font-weight: bold;
+}
+
+/* *-*-*-*-*-*-* Sort column *-*-*-*-*-*-* */
+th.sort {
+  cursor: pointer;
+  position: relative;
+  text-decoration: none;
+  color: #000000;
+}
+
+th.sort::after {
+  content: " ⇵";
+  font-size: 16px;
+  font-weight: bold;
+  color: #000000;
+}
+
+th.sort.asc::after {
+  content: " ↑";
+  font-size: 16px;
+  font-weight: bold;
+  color: #000000;
+}
+
+th.sort.desc::after {
+  content: " ↓";
+  font-size: 16px;
+  font-weight: bold;
+  color: #000000;
+}
+
+th.sort.asc,
+th.sort.desc {
+  font-weight: 700;
+}
+
+.table-sort {
+  color: #000000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.table-sort:hover {
+  color: #0b3f72;
+}
+
+.table-sort:active {
+  color: #000203;
+}
+
+/* *-*-*-*-*-* create new service *-*-*-*-*-* */
+.newservice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  width: 100%;
+}
+
+.newservice-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000000;
+  margin: 0;
+}
+
+/*style button*/
+.newservice-bt {
+  background-color: #29458b;
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 3px solid #29458b;
+}
+
+.newservice-bt:hover {
+  background-color: #e0e9ff;
+  color: #29458b;
+}
+
+.newservice-bt:active {
+  background-color: #1f3366;
+  border-color: #1f3366;
+  color: #e4ecff;
+}
+
+/*Style link*/
+.navigation {
+  color: #101e43;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navigation:hover {
+  color: #6591ff;
+}
+
+.navigation:active {
+  color: #101e43;
+}
+
+/* -------------------- Edit Service  -------------------- */
+section.img-sections fieldset {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #000000;
+  flex-wrap: wrap;
+}
+
+section.img-sections .section-img {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid #123b64;
+  box-shadow: 0 1px 5px rgba(19, 61, 103, 0.251);
+  padding: 15px;
+  border-radius: 6px;
+}
+
+section.img-sections img {
+  max-width: 100%;
+  height: 170px;
+  border-radius: 6px;
+  margin: 5px 0px 8px 12px;
+}
+
+section.img-sections figcaption {
+  margin: 0px 0px 8px 12px;
+}
+
+section.img-sections label {
+  font-weight: 600;
+  margin: 0px 0px 8px 12px;
+}
+
+section.img-sections small {
+  font-size: 13px;
+  color: #0084ff;
+  margin-top: 5px;
+}
+
+.save-edit {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.save-edit a {
+  margin-top: 13px;
+}
+
+.first-srevice {
+  color: #03214c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.first-srevice:hover {
+  color: #2063c7;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+/* *-*-*-*-*-* Step Style *-*-*-*-*-* */
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* Step */
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 160px;
+}
+
+/* Circle */
+.circle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/*  Label  */
+.stepper .step small {
+  font-size: 13px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/*  Completed  */
+.step.completed .circle {
+  background-color: #28a745;
+  color: #ffffff;
+}
+
+.step.completed .circle::after {
+  content: "✓";
+}
+
+.step.completed small {
+  color: #28a745;
+  font-weight: 700;
+  cursor: default;
+}
+
+.step.completed a {
+  cursor: pointer;
+}
+
+.step.completed a:hover .circle {
+  background-color: #218838;
+}
+
+/*  Current  */
+.step.current .circle {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.step.current .circle::after {
+  content: attr(data-step);
+}
+
+.step.current small {
+  color: #007bff;
+  font-weight: 700;
+  cursor: default;
+}
+
+/*  Pending  */
+.step.pending .circle {
+  background-color: #e9ecef;
+  border: 2px solid #6c757d;
+  color: #6c757d;
+}
+
+.step.pending small {
+  color: #6c757d;
+  font-weight: 400;
+  cursor: not-allowed;
+}
+
+.connector {
+  width: 80px;
+  height: 3px;
+  margin: 0 8px;
+  background-color: #dee2e6;
+}
+
+.connector.completed {
+  background-color: #28a745;
+}
+
+.step-link {
+  text-decoration: none;
+}
+
+.service-images-preview {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.main-image-star::after {
+  content: "★ main";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #ffd700;
+  color: #fff;
+  padding: 5px;
+  border-radius: 0 0 4px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Remove Button */
+.remove-image-btn {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 16px;
+  text-align: center;
+  padding: 0;
+}
+
+.remove-image-btn:hover {
+  background: #c82333;
+  color: white;
+}
+
+/* Class for custom select */
+.custom-select {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: white;
+  appearance: none;
+}
+
+/* Optgroup labels */
+.custom-select optgroup {
+  font-weight: bold;
+  background-color: #f8f9fa;
+  padding: 8px;
+}
+
+/* Options */
+.custom-select option {
+  padding-left: 20px;
+  background-color: white;
+  color: #000;
+}
+
+.custom-select option:hover {
+  background-color: #e9ecef;
+}
